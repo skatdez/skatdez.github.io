@@ -1,4 +1,4 @@
-<!DOCTYPE html> <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ru" data-theme="sky">
 <head>
 <meta charset="UTF-8">
@@ -7,32 +7,32 @@
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root,[data-theme="sky"]{--bg:#eaf4fb;--bg-2:#d6e9f7;--card:#fff;--bd:#c5ddec;--ink:#1a2e3f;--soft:#4d6a7f;--gold:#e0a84a;--gold-s:#f2e3c6;--blue:#2b7fc4;--blue-s:#d0e7f9;--green:#3d8066;--acc:#2b7fc4;--acc-ink:#fff;--shadow:0 8px 32px rgba(0,0,0,.08);--hdr:rgba(234,244,251,.72);--glass:rgba(255,255,255,.55);--gbd:rgba(255,255,255,.6);--bl1:rgba(43,127,196,.18);--bl2:rgba(224,168,74,.15)}
-[data-theme="cream"]{--bg:#f6f2ea;--bg-2:#efe9dd;--card:#fff;--bd:#efe9dd;--ink:#2a2620;--soft:#5b544a;--gold:#b8862b;--gold-s:#e7d3a4;--blue:#2f4a6b;--blue-s:#d9e2ec;--green:#3e6b4f;--acc:#2f4a6b;--hdr:rgba(246,242,234,.72);--glass:rgba(255,255,255,.5);--gbd:rgba(255,255,255,.5);--bl1:rgba(184,134,43,.15);--bl2:rgba(47,74,107,.12)}
-[data-theme="sepia"]{--bg:#f0e6d2;--bg-2:#e5d9c0;--card:#faf3e3;--bd:#d9caa8;--ink:#3a2e1e;--soft:#6b5a44;--gold:#a8722a;--gold-s:#e2c58f;--blue:#5a4a2e;--blue-s:#e0d1af;--green:#4a6a4a;--acc:#6b4a2a;--hdr:rgba(240,230,210,.75);--glass:rgba(250,243,227,.55);--gbd:rgba(217,202,168,.6);--bl1:rgba(168,114,42,.15);--bl2:rgba(90,74,46,.12)}
-[data-theme="forest"]{--bg:#0f1a16;--bg-2:#16241e;--card:#172620;--bd:#24382e;--ink:#dbe5dd;--soft:#93a89a;--gold:#c9a44a;--gold-s:#3a3018;--blue:#7cb3a0;--blue-s:#1e3a32;--green:#8cc49a;--acc:#3d7a5f;--hdr:rgba(15,26,22,.7);--glass:rgba(30,45,38,.5);--gbd:rgba(140,196,154,.12);--bl1:rgba(124,179,160,.12);--bl2:rgba(201,164,74,.08)}
-[data-theme="night"]{--bg:#0b1020;--bg-2:#131a30;--card:#131a30;--bd:#1f2a44;--ink:#dde3f2;--soft:#9099b5;--gold:#e0b877;--gold-s:#3a2f1c;--blue:#8ab0e6;--blue-s:#1c2a48;--green:#86b898;--acc:#3d5a96;--hdr:rgba(11,16,32,.7);--glass:rgba(19,26,48,.55);--gbd:rgba(138,176,230,.1);--bl1:rgba(138,176,230,.12);--bl2:rgba(224,184,119,.07)}
-[data-theme="dark"]{--bg:#14161a;--bg-2:#1d2025;--card:#1e2127;--bd:#2a2e35;--ink:#e8e6e1;--soft:#a5a29b;--gold:#d4a544;--gold-s:#3a2f1a;--blue:#7aa6d6;--blue-s:#1e2a3a;--green:#6ea77c;--acc:#4a6fa5;--hdr:rgba(20,22,26,.75);--glass:rgba(30,33,39,.55);--gbd:rgba(255,255,255,.06);--bl1:rgba(122,166,214,.1);--bl2:rgba(212,165,68,.06)}
+:root,[data-theme="sky"]{--bg:#eaf4fb;--bg-2:#d6e9f7;--card:#fff;--bd:#c5ddec;--ink:#1a2e3f;--soft:#3d5a70;--gold:#d99a35;--gold-s:#f2e3c6;--blue:#2b7fc4;--blue-s:#d0e7f9;--green:#2f7458;--acc:#2b7fc4;--acc-ink:#fff;--shadow:0 8px 32px rgba(0,0,0,.08);--hdr:rgba(234,244,251,.8);--glass:rgba(255,255,255,.65);--gbd:rgba(255,255,255,.7);--bl1:rgba(43,127,196,.18);--bl2:rgba(224,168,74,.15)}
+[data-theme="cream"]{--bg:#f6f2ea;--bg-2:#efe9dd;--card:#fff;--bd:#efe9dd;--ink:#2a2620;--soft:#4d453a;--gold:#a87521;--gold-s:#e7d3a4;--blue:#2f4a6b;--blue-s:#d9e2ec;--green:#3e6b4f;--acc:#2f4a6b;--hdr:rgba(246,242,234,.8);--glass:rgba(255,255,255,.65);--gbd:rgba(255,255,255,.6);--bl1:rgba(184,134,43,.15);--bl2:rgba(47,74,107,.12)}
+[data-theme="sepia"]{--bg:#f0e6d2;--bg-2:#e5d9c0;--card:#faf3e3;--bd:#d9caa8;--ink:#3a2e1e;--soft:#59493a;--gold:#8f5e20;--gold-s:#e2c58f;--blue:#5a4a2e;--blue-s:#e0d1af;--green:#3e5c3e;--acc:#6b4a2a;--hdr:rgba(240,230,210,.8);--glass:rgba(250,243,227,.7);--gbd:rgba(217,202,168,.6);--bl1:rgba(168,114,42,.15);--bl2:rgba(90,74,46,.12)}
+[data-theme="forest"]{--bg:#0f1a16;--bg-2:#16241e;--card:#172620;--bd:#24382e;--ink:#e0e9e2;--soft:#a8beb2;--gold:#d4b45a;--gold-s:#3a3018;--blue:#8cc4b0;--blue-s:#1e3a32;--green:#8cc49a;--acc:#3d7a5f;--hdr:rgba(15,26,22,.85);--glass:rgba(30,45,38,.65);--gbd:rgba(140,196,154,.15);--bl1:rgba(124,179,160,.12);--bl2:rgba(201,164,74,.08)}
+[data-theme="night"]{--bg:#0b1020;--bg-2:#131a30;--card:#131a30;--bd:#1f2a44;--ink:#e5eaf5;--soft:#a8b2c9;--gold:#f0c98a;--gold-s:#3a2f1c;--blue:#9ac0f0;--blue-s:#1c2a48;--green:#86b898;--acc:#3d5a96;--hdr:rgba(11,16,32,.85);--glass:rgba(19,26,48,.65);--gbd:rgba(138,176,230,.15);--bl1:rgba(138,176,230,.12);--bl2:rgba(224,184,119,.07)}
+[data-theme="dark"]{--bg:#14161a;--bg-2:#1d2025;--card:#1e2127;--bd:#2a2e35;--ink:#f0eee8;--soft:#b8b5ae;--gold:#e0b654;--gold-s:#3a2f1a;--blue:#8ab6e0;--blue-s:#1e2a3a;--green:#7ab88a;--acc:#4a6fa5;--hdr:rgba(20,22,26,.85);--glass:rgba(30,33,39,.65);--gbd:rgba(255,255,255,.08);--bl1:rgba(122,166,214,.1);--bl2:rgba(212,165,68,.06)}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font-family:'Inter',sans-serif;line-height:1.65;min-height:100vh;transition:background .3s,color .3s}
+body{background:var(--bg);color:var(--ink);font-family:'Inter',sans-serif;font-size:17px;line-height:1.7;min-height:100vh;transition:background .3s,color .3s}
 body::before{content:'';position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(circle at 15% 20%,var(--bl1),transparent 45%),radial-gradient(circle at 85% 75%,var(--bl2),transparent 45%)}
-h1,h2,h3{font-family:'Cormorant Garamond',serif;line-height:1.2;margin:0 0 .5em}
-h1{font-size:clamp(2rem,4vw,3rem)}h2{font-size:1.6rem}h3{font-size:1.2rem}
-p{margin-bottom:.8em}
+h1,h2,h3,h4{font-family:'Cormorant Garamond',serif;line-height:1.2;margin:0 0 .5em}
+h1{font-size:clamp(2.4rem,5vw,3.4rem)}h2{font-size:1.9rem}h3{font-size:1.45rem}
+p{margin-bottom:.9em}
 a{color:var(--blue);text-decoration:none}
-.hdr{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 16px;background:var(--hdr);backdrop-filter:blur(24px);position:sticky;top:0;z-index:100;border-bottom:1px solid var(--gbd);flex-wrap:wrap}
-.brand{display:flex;align-items:center;gap:8px;font-family:'Cormorant Garamond',serif;font-weight:700;font-size:1.3rem}
-.cross-btn{width:38px;height:38px;border-radius:50%;background:var(--acc);color:var(--gold-s);border:none;cursor:pointer;font-size:1.2rem;display:grid;place-items:center}
+.hdr{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 18px;background:var(--hdr);backdrop-filter:blur(24px);position:sticky;top:0;z-index:100;border-bottom:1px solid var(--gbd);flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-family:'Cormorant Garamond',serif;font-weight:700;font-size:1.6rem}
+.cross-btn{width:44px;height:44px;border-radius:50%;background:var(--acc);color:var(--gold-s);border:none;cursor:pointer;font-size:1.4rem;display:grid;place-items:center}
 .cross-btn:hover{transform:scale(1.08)}
-.nav{display:flex;flex-wrap:wrap;gap:1px;flex:1;justify-content:center}
-.nav a{padding:5px 9px;border-radius:999px;color:var(--soft);font-size:.78rem;font-weight:500;white-space:nowrap}
+.nav{display:flex;flex-wrap:wrap;gap:3px;flex:1;justify-content:center}
+.nav a{padding:7px 12px;border-radius:999px;color:var(--soft);font-size:.95rem;font-weight:500;white-space:nowrap}
 .nav a:hover{background:var(--bg-2);color:var(--ink)}
 .nav a.active{background:var(--acc);color:var(--acc-ink)}
-.tools{display:flex;gap:5px;align-items:center}
-.lang{width:40px;padding:5px;border-radius:999px;border:1.5px solid var(--bd);background:var(--glass);color:var(--ink);font:inherit;font-size:.7rem;font-weight:700;cursor:pointer}
-.themes{display:flex;gap:3px}
-.themes button{width:16px;height:16px;border-radius:50%;border:2px solid transparent;cursor:pointer;padding:0}
+.tools{display:flex;gap:6px;align-items:center}
+.lang{width:46px;padding:7px;border-radius:999px;border:1.5px solid var(--bd);background:var(--glass);color:var(--ink);font:inherit;font-size:.8rem;font-weight:700;cursor:pointer}
+.themes{display:flex;gap:4px}
+.themes button{width:20px;height:20px;border-radius:50%;border:2px solid transparent;cursor:pointer;padding:0}
 .themes button[data-th="sky"]{background:linear-gradient(135deg,#eaf4fb,#2b7fc4)}
 .themes button[data-th="cream"]{background:linear-gradient(135deg,#f6f2ea,#b8862b)}
 .themes button[data-th="sepia"]{background:linear-gradient(135deg,#f0e6d2,#a8722a)}
@@ -40,86 +40,87 @@ a{color:var(--blue);text-decoration:none}
 .themes button[data-th="night"]{background:linear-gradient(135deg,#0b1020,#8ab0e6)}
 .themes button[data-th="dark"]{background:linear-gradient(135deg,#14161a,#e8e6e1)}
 .themes button.on{border-color:var(--gold);transform:scale(1.15)}
-.main{max-width:980px;margin:0 auto;padding:24px 16px 60px}
-.hero{text-align:center;padding:30px 0 20px}
-.hero p{max-width:600px;margin:0 auto;color:var(--soft)}
-.sec-title{font-family:'Cormorant Garamond',serif;font-size:.95rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:30px 0 12px;font-weight:600}
-.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
-.card,.scene,.qa-item,.route,.bible-box,.deed,.prayer,.step,.principle,.d-sin,.tip,.policy,.notfound,.entry{background:var(--glass);backdrop-filter:blur(20px);border:1px solid var(--gbd);border-radius:18px;box-shadow:var(--shadow);padding:18px;position:relative;overflow:hidden;transition:transform .2s}
+.main{max-width:1000px;margin:0 auto;padding:28px 18px 70px}
+.hero{text-align:center;padding:36px 0 26px}
+.hero p{max-width:640px;margin:0 auto;color:var(--soft);font-size:1.15rem}
+.sec-title{font-family:'Cormorant Garamond',serif;font-size:1.15rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:36px 0 16px;font-weight:700}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card,.scene,.qa-item,.bible-box,.deed,.prayer,.step,.principle,.d-sin,.tip,.policy,.notfound,.entry{background:var(--glass);backdrop-filter:blur(20px);border:1px solid var(--gbd);border-radius:18px;box-shadow:var(--shadow);padding:20px;position:relative;overflow:hidden;transition:transform .2s}
 .card.click{cursor:pointer}
 .card.click:hover{transform:translateY(-3px)}
-.card .ic{font-size:1.5rem;display:block;margin-bottom:6px}
-.card p{color:var(--soft);font-size:.9rem;margin:0}
-.btn{display:inline-flex;align-items:center;gap:6px;padding:9px 16px;border-radius:999px;background:var(--acc);color:var(--acc-ink);border:none;font:inherit;font-size:.88rem;font-weight:500;cursor:pointer;text-decoration:none}
+.card .ic{font-size:1.8rem;display:block;margin-bottom:8px}
+.card h3{font-size:1.4rem}
+.card p{color:var(--soft);font-size:1.02rem;margin:0}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:999px;background:var(--acc);color:var(--acc-ink);border:none;font:inherit;font-size:1rem;font-weight:600;cursor:pointer;text-decoration:none}
 .btn:hover{filter:brightness(1.1)}
 .btn.ghost{background:var(--bg-2);color:var(--ink)}
-.btn.small{padding:5px 12px;font-size:.8rem}
-.crumbs{font-size:.8rem;color:var(--soft);margin-bottom:14px;padding-bottom:8px;border-bottom:1px solid var(--bd)}
+.btn.small{padding:7px 14px;font-size:.9rem}
+.crumbs{font-size:.95rem;color:var(--soft);margin-bottom:18px;padding-bottom:10px;border-bottom:1px solid var(--bd)}
 .crumbs a{color:var(--soft)}
-.crumbs .sep{margin:0 5px;color:var(--gold-s)}
-.crumbs .cur{color:var(--ink);font-weight:500}
-.q{width:100%;text-align:left;padding:14px 18px;background:transparent;border:none;font:inherit;font-weight:500;font-size:.94rem;cursor:pointer;display:flex;justify-content:space-between;color:var(--ink);gap:10px;align-items:center}
-.q::after{content:'+';font-size:1.2rem;color:var(--gold)}
+.crumbs .sep{margin:0 6px;color:var(--gold-s)}
+.crumbs .cur{color:var(--ink);font-weight:600}
+.q{width:100%;text-align:left;padding:16px 20px;background:transparent;border:none;font:inherit;font-weight:600;font-size:1.05rem;cursor:pointer;display:flex;justify-content:space-between;color:var(--ink);gap:10px;align-items:center}
+.q::after{content:'+';font-size:1.4rem;color:var(--gold)}
 .qa-item.open .q::after{transform:rotate(45deg)}
-.a{max-height:0;overflow:hidden;transition:max-height .3s,padding .3s;padding:0 18px;color:var(--soft);font-size:.9rem}
-.qa-item.open .a{max-height:600px;padding:0 18px 14px}
-.scene{padding:24px;margin-bottom:14px}
-.scene-txt{font-family:'Cormorant Garamond',serif;font-size:1.2rem;margin-bottom:16px}
-.choice{display:block;width:100%;text-align:left;padding:12px 16px;margin-bottom:8px;border-radius:12px;border:1.5px solid var(--bd);background:var(--card);font:inherit;font-size:.94rem;cursor:pointer;color:var(--ink);transition:all .15s}
+.a{max-height:0;overflow:hidden;transition:max-height .3s,padding .3s;padding:0 20px;color:var(--soft);font-size:1rem}
+.qa-item.open .a{max-height:600px;padding:0 20px 16px}
+.scene{padding:28px;margin-bottom:16px}
+.scene-txt{font-family:'Cormorant Garamond',serif;font-size:1.35rem;margin-bottom:20px}
+.choice{display:block;width:100%;text-align:left;padding:14px 18px;margin-bottom:10px;border-radius:12px;border:1.5px solid var(--bd);background:var(--card);font:inherit;font-size:1.02rem;cursor:pointer;color:var(--ink);transition:all .15s}
 .choice:hover{border-color:var(--gold);background:var(--bg-2)}
-.outcome{padding:14px;background:var(--bg-2);border-left:3px solid var(--gold);border-radius:8px;font-style:italic;color:var(--soft);margin-bottom:12px}
-.bible-box{padding:18px;margin-bottom:12px}
-.sel-row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;align-items:center}
-.sel-row select{padding:8px 10px;border-radius:10px;border:1.5px solid var(--bd);background:var(--card);color:var(--ink);font:inherit;font-size:.9rem;min-width:140px}
-.b-text{font-family:'Cormorant Garamond',serif;font-size:1.05rem;line-height:1.7}
-.b-text .v{font-size:.65rem;color:var(--gold);font-weight:600;margin-right:3px;vertical-align:super}
-.loading{text-align:center;color:var(--soft);padding:16px;font-style:italic}
-.filters{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
-.chip{padding:5px 12px;border-radius:999px;border:1.5px solid var(--bd);background:var(--glass);font:inherit;font-size:.8rem;cursor:pointer;color:var(--soft)}
+.outcome{padding:16px;background:var(--bg-2);border-left:4px solid var(--gold);border-radius:8px;font-style:italic;color:var(--soft);margin-bottom:14px;font-size:1.02rem}
+.bible-box{padding:20px;margin-bottom:14px}
+.sel-row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px;align-items:center}
+.sel-row select{padding:10px 12px;border-radius:10px;border:1.5px solid var(--bd);background:var(--card);color:var(--ink);font:inherit;font-size:1rem;min-width:160px}
+.b-text{font-family:'Cormorant Garamond',serif;font-size:1.25rem;line-height:1.75}
+.b-text .v{font-size:.75rem;color:var(--gold);font-weight:700;margin-right:4px;vertical-align:super}
+.loading{text-align:center;color:var(--soft);padding:18px;font-style:italic;font-size:1.05rem}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.chip{padding:7px 14px;border-radius:999px;border:1.5px solid var(--bd);background:var(--glass);font:inherit;font-size:.92rem;font-weight:500;cursor:pointer;color:var(--soft)}
 .chip.on{background:var(--acc);color:var(--acc-ink);border-color:var(--acc)}
-#map{height:380px;border-radius:18px;margin-bottom:16px;border:1px solid var(--gbd);z-index:1;background:var(--card)}
-.deed{display:flex;gap:10px;padding:14px;margin-bottom:8px;cursor:pointer;align-items:flex-start}
+#map{height:420px;border-radius:18px;margin-bottom:18px;border:1px solid var(--gbd);z-index:1;background:var(--card)}
+.deed{display:flex;gap:12px;padding:16px;margin-bottom:10px;cursor:pointer;align-items:flex-start}
 .deed.done{background:var(--bg-2);border-color:var(--green)}
-.deed input{margin-top:3px;width:18px;height:18px;accent-color:var(--green);cursor:pointer}
-.deed-txt strong{display:block;margin-bottom:2px;font-size:.94rem}
-.deed-txt span{color:var(--soft);font-size:.85rem}
-.bar{height:6px;background:var(--bg-2);border-radius:999px;overflow:hidden;margin:10px 0}
+.deed input{margin-top:4px;width:20px;height:20px;accent-color:var(--green);cursor:pointer}
+.deed-txt strong{display:block;margin-bottom:3px;font-size:1.02rem}
+.deed-txt span{color:var(--soft);font-size:.94rem}
+.bar{height:8px;background:var(--bg-2);border-radius:999px;overflow:hidden;margin:12px 0}
 .bar>div{height:100%;background:var(--green);transition:width .4s}
-textarea{width:100%;min-height:110px;padding:12px;border-radius:12px;border:1.5px solid var(--bd);background:var(--glass);color:var(--ink);font:inherit;font-size:.92rem}
+textarea{width:100%;min-height:130px;padding:14px;border-radius:12px;border:1.5px solid var(--bd);background:var(--glass);color:var(--ink);font:inherit;font-size:1rem}
 textarea:focus{outline:none;border-color:var(--gold)}
-.entry{padding:12px;margin-top:10px;border-left:3px solid var(--gold-s);font-size:.9rem}
-.entry .meta{color:var(--soft);font-size:.75rem;margin-bottom:3px}
-.prayer{padding:18px;margin-bottom:12px}
-.prayer h3{margin:0 0 8px}
-.prayer .txt{font-family:'Cormorant Garamond',serif;font-size:1.05rem;line-height:1.75;white-space:pre-line}
-.prayer .note{font-size:.8rem;color:var(--soft);margin-top:8px;font-style:italic}
-.step{display:flex;gap:12px;margin-bottom:8px;align-items:flex-start;padding:14px}
-.step .n{flex-shrink:0;width:28px;height:28px;border-radius:50%;background:var(--gold-s);color:var(--gold);display:grid;place-items:center;font-weight:700;font-family:'Cormorant Garamond',serif;font-size:1rem}
-.step h4{margin:0 0 3px;font-size:1rem}
-.step p{margin:0;color:var(--soft);font-size:.88rem}
-.principle{padding:14px;margin-bottom:8px}
-.principle h4{margin:0 0 4px;font-size:.98rem}
-.principle p{margin:0;color:var(--soft);font-size:.88rem}
-.d-sin{display:flex;gap:12px;padding:14px;margin-bottom:8px;align-items:flex-start}
-.d-sin .ic{font-size:1.4rem;flex-shrink:0;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--bg-2)}
-.d-sin h4{margin:0 0 3px;font-size:1rem}
-.d-sin p{margin:0;color:var(--soft);font-size:.86rem}
-.tip{display:flex;gap:12px;padding:14px;margin-bottom:8px;align-items:flex-start}
-.tip .em{font-size:1.3rem;flex-shrink:0;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--bg-2)}
-.tip h4{margin:0 0 3px;font-size:1rem}
-.tip p{margin:0;color:var(--soft);font-size:.88rem}
-.saint-img{width:100%;height:180px;object-fit:cover;border-radius:12px;margin-bottom:8px}
-.rank{display:inline-block;padding:2px 8px;border-radius:999px;font-size:.65rem;font-weight:600;text-transform:uppercase;background:var(--blue-s);color:var(--blue)}
-.years{font-size:.78rem;color:var(--soft)}
-.smeta{font-size:.82rem;color:var(--soft);display:flex;flex-direction:column;gap:4px;margin-top:6px}
+.entry{padding:14px;margin-top:12px;border-left:4px solid var(--gold-s);font-size:1rem}
+.entry .meta{color:var(--soft);font-size:.85rem;margin-bottom:4px}
+.prayer{padding:22px;margin-bottom:14px}
+.prayer h3{margin:0 0 10px;font-size:1.5rem}
+.prayer .txt{font-family:'Cormorant Garamond',serif;font-size:1.25rem;line-height:1.85;white-space:pre-line}
+.prayer .note{font-size:.92rem;color:var(--soft);margin-top:10px;font-style:italic}
+.step{display:flex;gap:14px;margin-bottom:10px;align-items:flex-start;padding:16px}
+.step .n{flex-shrink:0;width:34px;height:34px;border-radius:50%;background:var(--gold-s);color:var(--gold);display:grid;place-items:center;font-weight:700;font-family:'Cormorant Garamond',serif;font-size:1.15rem}
+.step h4{margin:0 0 4px;font-size:1.12rem}
+.step p{margin:0;color:var(--soft);font-size:.98rem}
+.principle{padding:16px;margin-bottom:10px}
+.principle h4{margin:0 0 5px;font-size:1.12rem}
+.principle p{margin:0;color:var(--soft);font-size:.98rem}
+.d-sin{display:flex;gap:14px;padding:16px;margin-bottom:10px;align-items:flex-start}
+.d-sin .ic{font-size:1.6rem;flex-shrink:0;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--bg-2)}
+.d-sin h4{margin:0 0 4px;font-size:1.12rem}
+.d-sin p{margin:0;color:var(--soft);font-size:.96rem}
+.tip{display:flex;gap:14px;padding:16px;margin-bottom:10px;align-items:flex-start}
+.tip .em{font-size:1.5rem;flex-shrink:0;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--bg-2)}
+.tip h4{margin:0 0 4px;font-size:1.12rem}
+.tip p{margin:0;color:var(--soft);font-size:.98rem}
+.saint-img{width:100%;height:200px;object-fit:cover;border-radius:12px;margin-bottom:10px}
+.rank{display:inline-block;padding:3px 10px;border-radius:999px;font-size:.78rem;font-weight:700;text-transform:uppercase;background:var(--blue-s);color:var(--blue)}
+.years{font-size:.9rem;color:var(--soft)}
+.smeta{font-size:.94rem;color:var(--soft);display:flex;flex-direction:column;gap:5px;margin-top:8px}
 .smeta b{color:var(--ink)}
-.callout{padding:14px;border-radius:12px;border-left:4px solid var(--gold);background:var(--glass);margin:14px 0;border:1px solid var(--gbd);border-left-width:4px}
+.callout{padding:16px;border-radius:12px;border-left:4px solid var(--gold);background:var(--glass);margin:16px 0;border:1px solid var(--gbd);border-left-width:4px}
 .callout.warn{border-left-color:#c0392b}
-.footer{text-align:center;padding:20px;color:var(--soft);font-size:.82rem;border-top:1px solid var(--bd);margin-top:30px}
-.footer a{margin:0 5px;color:var(--blue)}
-.support{background:linear-gradient(135deg,#ff6b6b,#ee5a5a)!important;color:#fff!important;font-weight:600}
-.err{max-width:900px;margin:20px auto;padding:16px;background:#fee;border:2px solid #c33;border-radius:8px;color:#900;font-family:monospace;font-size:13px;white-space:pre-wrap;word-break:break-word}
-@media(max-width:640px){.nav a{padding:4px 7px;font-size:.72rem}.brand{font-size:1.1rem}.cross-btn{width:32px;height:32px}#map{height:280px}.themes button{width:14px;height:14px}}
+.footer{text-align:center;padding:24px;color:var(--soft);font-size:.95rem;border-top:1px solid var(--bd);margin-top:40px}
+.footer a{margin:0 6px;color:var(--blue)}
+.support{background:linear-gradient(135deg,#ff6b6b,#ee5a5a)!important;color:#fff!important;font-weight:700}
+.err{max-width:900px;margin:20px auto;padding:16px;background:#fee;border:2px solid #c33;border-radius:8px;color:#900;font-family:monospace;font-size:14px;white-space:pre-wrap;word-break:break-word}
+@media(max-width:640px){.nav a{padding:6px 10px;font-size:.88rem}.brand{font-size:1.3rem}.cross-btn{width:38px;height:38px;font-size:1.2rem}#map{height:300px}.themes button{width:18px;height:18px}.hero p{font-size:1rem}.q{font-size:1rem}.choice{font-size:1rem}}
 </style>
 </head>
 <body>
@@ -141,14 +142,12 @@ textarea:focus{outline:none;border-color:var(--gold)}
     </div>
   </div>
 </header>
-<main class="main" id="app"><p style="text-align:center;color:var(--soft);padding:30px">Загрузка…</p></main>
+<main class="main" id="app"><p style="text-align:center;color:var(--soft);padding:40px;font-size:1.1rem">Загрузка…</p></main>
 <footer class="footer" id="footer"></footer>
-
 <script>
-/* Диагностика — до всего остального */
 window.onerror = function(m, s, l, c, e){
   var el = document.getElementById('app');
-  if(el) el.innerHTML = '<div class="err"><b>Ошибка JavaScript:</b>\n\n' + (e && e.stack ? e.stack : m) + '\n\nОткройте F12 → Console для деталей.</div>';
+  if(el) el.innerHTML = '<div class="err"><b>Ошибка JavaScript:</b>\n\n' + (e && e.stack ? e.stack : m) + '\n\nОткройте F12 → Console.</div>';
   return false;
 };
 </script>
@@ -156,10 +155,7 @@ window.onerror = function(m, s, l, c, e){
 <script>
 (function(){
 "use strict";
-
-/* ===== ДАННЫЕ ===== */
 var CROSSES = [{s:'☦',l:'Православный'},{s:'✝',l:'Латинский'},{s:'✚',l:'Греческий'},{s:'☧',l:'Хи-Ро'},{s:'✞',l:'Протестантский'}];
-
 var TXT = {
 ru:{
   nav:{home:'Главная',story:'Истории',bible:'Библия',prayers:'Молитвы',tips:'Советы',sins:'Грехи',saints:'Святые',qa:'Вопросы',map:'Карта',deeds:'Дела',diary:'Дневник'},
@@ -174,7 +170,7 @@ ru:{
     sins:['🕊','Грехи','7 смертных грехов'],
     saints:['🕯','Святые','Жития и фото'],
     qa:['❓','Вопросы','Частые вопросы'],
-    map:['🏘','Карта','150+ мест мира'],
+    map:['🏘','Карта','90+ мест мира'],
     deeds:['🤲','Дела','7 дел в неделю'],
     diary:['📔','Дневник','Личные заметки']
   }},
@@ -189,7 +185,7 @@ ru:{
   deeds:{title:'7 добрых дел',sub:'Каждую неделю новые.',week:'Неделя',of:'из',done:'Все выполнены 🙏'},
   diary:{title:'Дневник',sub:'Заметки в браузере.',ph:'Что откликнулось?',save:'Сохранить',notes:'Заметки',empty:'Пусто.'},
   nf:{title:'Страница не найдена',sub:'Ссылка устарела.',home:'Домой'},
-  privacy:{title:'Политика конфиденциальности',intro:'Уважаем приватность.',l1:'Не собираем данные.',l2:'Дневник только в браузере.',l3:'Прогресс — локально.',l4:'Библия — bible-api.com; карта — OpenStreetMap.'}
+  privacy:{title:'Политика конфиденциальности',intro:'Уважаем приватность.',l1:'Что собираем',l2:'Дневник только в браузере.',l3:'Прогресс — локально.',l4:'Библия — bible-api.com; карта — OpenStreetMap.'}
 },
 en:{
   nav:{home:'Home',story:'Stories',bible:'Bible',prayers:'Prayers',tips:'Tips',sins:'Sins',saints:'Saints',qa:'Questions',map:'Map',deeds:'Deeds',diary:'Diary'},
@@ -204,7 +200,7 @@ en:{
     sins:['🕊','Sins','7 deadly sins'],
     saints:['🕯','Saints','Lives and photos'],
     qa:['❓','Questions','Common questions'],
-    map:['🏘','Map','150+ places'],
+    map:['🏘','Map','90+ places'],
     deeds:['🤲','Deeds','7 weekly'],
     diary:['📔','Diary','Notes']
   }},
@@ -219,9 +215,8 @@ en:{
   deeds:{title:'7 deeds',sub:'New every week.',week:'Week',of:'of',done:'All done 🙏'},
   diary:{title:'Diary',sub:'Notes in browser.',ph:'What resonated?',save:'Save',notes:'Notes',empty:'Empty.'},
   nf:{title:'Page not found',sub:'Link may be old.',home:'Home'},
-  privacy:{title:'Privacy',intro:'We respect privacy.',l1:'No data collection.',l2:'Diary in browser only.',l3:'Progress local.',l4:'Bible — bible-api.com; map — OpenStreetMap.'}
+  privacy:{title:'Privacy',intro:'We respect privacy.',l1:'What we collect',l2:'Diary in browser only.',l3:'Progress local.',l4:'Bible — bible-api.com; map — OpenStreetMap.'}
 }};
-
 var STORY = {
 ru:{title:'Добрый самарянин',sub:'Лк 10:25-37',intro:'Дорога из Иерусалима в Иерихон. Впереди — кто-то лежит.',scenes:[
 {t:'На камнях лежит избитый человек.',c:[{t:'Осмотреть его',s:2,o:'Он дышит.'},{t:'Пройти мимо',s:-1,o:'Его лицо не выходит из головы.'},{t:'Позвать кого-то',s:0,o:'Никого.'}]},
@@ -238,11 +233,10 @@ en:{title:'Good Samaritan',sub:'Lk 10:25-37',intro:'Road from Jerusalem to Jeric
 {t:'Next day.',c:[{t:'Ask how he is',s:1,o:'"You saved me".'},{t:'Smile and leave',s:1,o:'Words not needed.'},{t:'Say it meant nothing',s:0,o:'"It did".'}]}
 ],fin:{title:'Who did you turn out to be?',refl:'Jesus changes the question.',verse:'"Go and do likewise." — Lk 10:37'}}
 };
-
 var PRAYERS = {
 ru:[
 {title:'Отче наш',txt:'Отче наш, Иже еси на небесех! Да святится имя Твое, да приидет Царствие Твое, да будет воля Твоя, яко на небеси и на земли. Хлеб наш насущный даждь нам днесь; и остави нам долги наша, якоже и мы оставляем должником нашим; и не введи нас во искушение, но избави нас от лукаваго. Аминь.',note:'Молитва Господня (Мф 6:9-13).'},
-{title:'Богородице Дево, радуйся',txt:'Богородице Дево, радуйся, Благодатная Марие, Господь с Тобою; благословенна Ты в женах и благословен Плод чрева Твоего, яко Спаса родила еси душ наших.',note:'Приветствие архангела Гавриила (Лк 1:28).'},
+{title:'Богородице Дево, радуйся',txt:'Богородице Дево, радуйся, Благодатная Марие, Господь с Тобою; благословенна Ты в женах и благословен Плод чрева Твоего, яко Спаса родила еси душ наших.',note:'Лк 1:28.'},
 {title:'Символ веры',txt:'Верую во единаго Бога Отца, Вседержителя, Творца небу и земли, видимым же всем и невидимым. И во единаго Господа Иисуса Христа, Сына Божия, Единороднаго, Иже от Отца рожденнаго прежде всех век; Света от Света, Бога истинна от Бога истинна, рожденна, несотворенна, единосущна Отцу, Имже вся быша. Нас ради человек и нашего ради спасения сшедшаго с небес и воплотившагося от Духа Свята и Марии Девы и вочеловечшася. Распятаго же за ны при Понтийстем Пилате, и страдавша, и погребенна. И воскресшаго в третий день по Писанием. И возшедшаго на небеса, и седяща одесную Отца. И паки грядущаго со славою судити живым и мертвым, Егоже Царствию не будет конца. И в Духа Святаго, Господа Животворящаго, Иже от Отца исходящаго, Иже со Отцем и Сыном спокланяема и сславима, глаголавшаго пророки. Во едину Святую, Соборную и Апостольскую Церковь. Исповедую едино крещение во оставление грехов. Чаю воскресения мертвых, и жизни будущаго века. Аминь.',note:'Изложение веры.'},
 {title:'Молитва Оптинских старцев',txt:'Господи, дай мне с душевным спокойствием встретить всё, что принесёт мне наступающий день. Дай мне всецело предаться воле Твоей Святой. На всякий час сего дня во всём наставь и поддержи меня. Какие бы я ни получал известия в течение дня, научи меня принять их со спокойной душою. Во всех словах и делах моих руководи моими мыслями и чувствами. Во всех непредвиденных случаях не дай мне забыть, что всё ниспослано Тобой. Научи меня прямо и разумно действовать с каждым членом семьи моей, никого не смущая и не огорчая. Господи, дай мне силу перенести утомление наступающего дня. Руководи моею волею и научи меня молиться, верить, надеяться, терпеть, прощать и любить. Аминь.',note:'Приписывается Амвросию Оптинскому.'}
 ],
@@ -252,7 +246,6 @@ en:[
 {title:'The Creed',txt:'I believe in one God, the Father Almighty, Maker of heaven and earth, and of all things visible and invisible. And in one Lord Jesus Christ, the Son of God, the Only-begotten, begotten of the Father before all ages. Who for us men and for our salvation came down from heaven, and was incarnate of the Holy Spirit and the Virgin Mary, and became man. And was crucified for us under Pontius Pilate, and suffered, and was buried. And arose again on the third day according to the Scriptures. And ascended into heaven, and sits at the right hand of the Father. And shall come again with glory. And in the Holy Spirit, the Lord, the Giver of life. In one Holy, Catholic, and Apostolic Church. I look for the resurrection of the dead, and the life of the world to come. Amen.',note:'Summary of faith.'},
 {title:'Optina Elders\' Prayer',txt:'Lord, give me peace of mind to meet all that this day will bring. Let me surrender completely to Your holy will. Guide and support me every hour. Whatever news I receive, teach me to accept it with calmness. Teach me to act rightly with each member of my family. Give me strength to bear the weariness of the day. Teach me to pray, believe, hope, endure, forgive, and love. Amen.',note:'Attributed to St. Ambrose of Optina.'}
 ]};
-
 var TIPS = {
 ru:[
 {em:'🕯',title:'Помолись одной фразой',txt:'«Господи, помоги мне сейчас». Этого достаточно.'},
@@ -268,7 +261,6 @@ en:[
 {em:'🤝',title:'Write to someone you owe',txt:'First step is hardest.'},
 {em:'📝',title:'Write one gratitude',txt:'One thing you\'re grateful for.'}
 ]};
-
 var DEADLY = {
 ru:[
 {ic:'👑',t:'Гордость',v:'Смирение',d:'Ставит себя выше других, не может просить прощения.'},
@@ -288,7 +280,6 @@ en:[
 {ic:'🍽',t:'Gluttony',v:'Abstinence',d:'Overeating.'},
 {ic:'😒',t:'Envy',v:'Love',d:'Pain at another\'s success.'}
 ]};
-
 var PRINCIPLES = {
 ru:[
 {title:'Признать честно',txt:'Пока отрицаешь — не сдвинешься.',verse:'1 Ин 1:9'},
@@ -306,7 +297,6 @@ en:[
 {title:'Fall is not the end',txt:'Get up.',verse:'Prov 24:16'},
 {title:'Grace, not self-save',txt:'Forgiveness is given.',verse:'Eph 2:8'}
 ]};
-
 var LUST = {
 ru:[
 {title:'Не «просто не думай»',txt:'Переключи внимание: встань, выйди, попей воды.'},
@@ -326,7 +316,6 @@ en:[
 {title:'Confession',txt:'Spoken aloud loses power.'},
 {title:'Don\'t despair',txt:'Get up.'}
 ]};
-
 var OTHERS = {
 ru:[
 {title:'Гнев',txt:'Пауза, дыхание, движение.'},
@@ -348,22 +337,18 @@ en:[
 {title:'Gluttony',txt:'Regular meals.'},
 {title:'Sloth',txt:'Small action now.'}
 ]};
-
 var CHECKLIST = {
 ru:['Назови один грех на эту неделю','Найди человека, которому можешь сказать','Поставь один физический барьер','Помолись: «Господи, помоги сейчас»','Ляг спать вовремя — сегодня'],
 en:['Name one sin this week','Find one person you can tell','Set one physical barrier','Pray: "Lord, help me now"','Go to bed on time — today']
 };
-
 var HELP = {
 ru:['Зависимость — нужен специалист.','Суицидальные мысли — к психиатру.','Насилие — уходи и обращайся за помощью.'],
 en:['Addiction — specialist needed.','Suicidal thoughts — psychiatrist.','Violence — leave and seek help.']
 };
-
 var READINGS = {
 ru:['«Невидимая брань» — Никодим Святогорец','«Исповедь» — Августин','Псалмы 50, 37, 24, 118','Письма Оптинских старцев'],
 en:['"Unseen Warfare" — Nicodemus','"Confessions" — Augustine','Psalms 50, 37, 24, 118','Optina Letters']
 };
-
 var SAINTS = {
 ru:[
 {n:'Николай Чудотворец',y:'ок. 270–343',r:'Святитель',rk:'svyatitel',img:'https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Nikolaj-chudotvorec.jpg/400px-Nikolaj-chudotvorec.jpg',sh:'Архиепископ Мир Ликийских.',rel:'Базилика Св. Николая, Бари',lat:41.119,lng:16.870,mem:'19 дек, 22 мая',help:'о путешествиях, о детях'},
@@ -391,7 +376,6 @@ en:[
 {n:'Alexander Nevsky',y:'1221–1263',r:'Prince',rk:'knyaz',img:'https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Alexander_Nevsky_icon.jpg/400px-Alexander_Nevsky_icon.jpg',sh:'Grand Prince.',rel:'St. Petersburg',lat:59.921,lng:30.389,mem:'Sep 12, Dec 6',help:'defence'},
 {n:'Andrew the First-Called',y:'1st c.',r:'Apostle',rk:'apostol',img:'https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Andrew_the_First-Called.jpg/400px-Andrew_the_First-Called.jpg',sh:'First called by Christ.',rel:'Patras',lat:38.246,lng:21.735,mem:'Dec 13',help:'mission, sailors'}
 ]};
-
 var QUESTIONS = {
 ru:[
 {q:'Кто такой Иисус Христос?',a:'Христиане верят, что Иисус — Сын Божий, ставший человеком. Он родился в Вифлееме, учил о Царстве Божьем, был распят и, по свидетельству учеников, воскрес.'},
@@ -407,12 +391,8 @@ en:[
 {q:'Do I need to be perfect?',a:'No. The Church is a hospital, not a club of saints.'},
 {q:'How to start reading the Bible?',a:'With the Gospel of Luke.'}
 ]};
-
-/* Компактный конструктор мест */
 function PL(nr,ne,cr,ce,fr,fe,ty,la,ln){return{name:{ru:nr,en:ne},city:{ru:cr,en:ce},format:{ru:fr,en:fe},type:ty,lat:la,lng:ln};}
-
 var PLACES = [
-/* Россия */
 PL('Троице-Сергиева лавра','Trinity Lavra','Сергиев Посад','Sergiev Posad','Лавра','Lavra','trad',56.310,38.131),
 PL('Оптина пустынь','Optina','Козельск','Kozelsk','Монастырь','Monastery','trad',54.053,35.832),
 PL('Валаам','Valaam','Валаам','Valaam','Монастырь','Monastery','trad',61.389,30.945),
@@ -441,7 +421,6 @@ PL('Василия Блаженного','St. Basil','Москва','Moscow','С
 PL('Казанский СПб','Kazan','СПб','St. Petersburg','Собор','Cathedral','trad',59.934,30.324),
 PL('Вознесенский Новосибирск','Ascension','Новосибирск','Novosibirsk','Собор','Cathedral','trad',55.030,82.920),
 PL('Казанский Казань','Kazan','Казань','Kazan','Собор','Cathedral','trad',55.796,49.105),
-/* Афон */
 PL('Великая Лавра','Great Lavra','Афон','Athos','Монастырь','Monastery','athos',40.1614,24.3831),
 PL('Ватопед','Vatopedi','Афон','Athos','Монастырь','Monastery','athos',40.3075,24.2169),
 PL('Иверон','Iveron','Афон','Athos','Монастырь','Monastery','athos',40.3192,24.2486),
@@ -462,7 +441,6 @@ PL('Есфигмен','Esphigmenou','Афон','Athos','Монастырь','Mon
 PL('Свято-Пантелеимонов','Panteleimon','Афон','Athos','Монастырь','Monastery','athos',40.2403,24.2639),
 PL('Костамонит','Konstamonitou','Афон','Athos','Монастырь','Monastery','athos',40.2761,24.2294),
 PL('Кутлумуш','Koutloumousiou','Афон','Athos','Монастырь','Monastery','athos',40.2833,24.2233),
-/* Святая Земля */
 PL('Гроб Господень','Holy Sepulchre','Иерусалим','Jerusalem','Храм','Church','world',31.7784,35.2298),
 PL('Вифлеем','Nativity','Вифлеем','Bethlehem','Собор','Cathedral','world',31.7043,35.2075),
 PL('Елеон','Mount of Olives','Иерусалим','Jerusalem','Гора','Mountain','world',31.7784,35.2456),
@@ -472,7 +450,6 @@ PL('Капернаум','Capernaum','Капернаум','Capernaum','Город
 PL('Кумран','Qumran','Кумран','Qumran','Пещеры','Caves','world',31.7417,35.4619),
 PL('Фавор','Mount Tabor','Фавор','Tabor','Гора','Mountain','world',32.6864,35.3900),
 PL('Иерихон','Jericho','Иерихон','Jericho','Город','Town','world',31.8667,35.4500),
-/* Метеора */
 PL('Большой Метеор','Great Meteoron','Метеора','Meteora','Монастырь','Monastery','world',39.7217,21.6306),
 PL('Варлаам','Varlaam','Метеора','Meteora','Монастырь','Monastery','world',39.7233,21.6317),
 PL('Русану','Rousanou','Метеора','Meteora','Монастырь','Monastery','world',39.7200,21.6339),
@@ -480,36 +457,29 @@ PL('Св. Николая','St. Nicholas','Метеора','Meteora','Монас�
 PL('Св. Троицы','Holy Trinity','Метеора','Meteora','Монастырь','Monastery','world',39.7225,21.6300),
 PL('Св. Стефана','St. Stephen','Метеора','Meteora','Монастырь','Monastery','world',39.7200,21.6306),
 PL('Патмос','Patmos','Патмос','Patmos','Монастырь','Monastery','world',37.3167,26.5500),
-/* Италия */
 PL('Собор Св. Петра','St. Peter','Ватикан','Vatican','Собор','Cathedral','world',41.9022,12.4539),
 PL('Бари','St. Nicholas','Бари','Bari','Собор','Cathedral','world',41.1194,16.8697),
 PL('Ассизи','St. Francis','Ассизи','Assisi','Собор','Cathedral','world',43.0747,12.6061),
 PL('Венеция','St. Mark','Венеция','Venice','Собор','Cathedral','world',45.4345,12.3397),
-/* Турция */
 PL('Св. София Стамбул','Hagia Sophia','Стамбул','Istanbul','Собор','Cathedral','world',41.0086,28.9802),
 PL('Эфес','Ephesus','Эфес','Ephesus','Храм','Church','world',37.9414,27.3364),
 PL('Каппадокия','Cappadocia','Каппадокия','Cappadocia','Пещеры','Caves','world',38.6431,34.8289),
-/* Египет */
 PL('Висячая церковь','Hanging Church','Каир','Cairo','Храм','Church','world',30.0444,31.2306),
 PL('Св. Антоний','St. Anthony','Египет','Egypt','Монастырь','Monastery','world',28.9167,32.3500),
-/* Грузия / Армения */
 PL('Светицховели','Svetitskhoveli','Мцхета','Mtskheta','Собор','Cathedral','world',41.8422,44.7214),
 PL('Джвари','Jvari','Мцхета','Mtskheta','Монастырь','Monastery','world',41.8383,44.7147),
 PL('Гелати','Gelati','Кутаиси','Kutaisi','Монастырь','Monastery','world',42.2967,42.7506),
 PL('Эчмиадзин','Etchmiadzin','Вагаршапат','Vagharshapat','Собор','Cathedral','world',40.1628,44.2939),
 PL('Гегард','Geghard','Гегард','Geghard','Монастырь','Monastery','world',40.1406,44.8197),
 PL('Хор Вирап','Khor Virap','Арарат','Ararat','Монастырь','Monastery','world',39.8783,44.5769),
-/* Сербия / Болгария / Румыния */
 PL('Студеница','Studenica','Студеница','Studenica','Монастырь','Monastery','world',43.4853,20.5314),
 PL('Рильский','Rila','Рила','Rila','Монастырь','Monastery','world',42.1333,23.3400),
 PL('Александро-Невский София','Alexander Nevsky','София','Sofia','Собор','Cathedral','world',42.6956,23.3328),
 PL('Воронец','Voroneț','Воронец','Voroneț','Монастырь','Monastery','world',47.5167,25.8500),
-/* Украина / Кипр */
 PL('Киево-Печерская','Kyiv Pechersk','Киев','Kyiv','Лавра','Lavra','world',50.4322,30.5586),
 PL('София Киевская','St. Sophia','Киев','Kyiv','Собор','Cathedral','world',50.4528,30.5144),
 PL('Почаевская','Pochayiv','Почаев','Pochayiv','Лавра','Lavra','world',49.9994,25.5000),
 PL('Киккос','Kykkos','Кипр','Cyprus','Монастырь','Monastery','world',34.9833,32.7333),
-/* Западная Европа */
 PL('Сантьяго','Santiago','Испания','Spain','Собор','Cathedral','world',42.8808,-8.5447),
 PL('Саграда Фамилия','Sagrada','Барселона','Barcelona','Собор','Cathedral','world',41.4036,2.1744),
 PL('Нотр-Дам','Notre-Dame','Париж','Paris','Собор','Cathedral','world',48.8530,2.3499),
@@ -525,11 +495,9 @@ PL('Св. Вита','St. Vitus','Прага','Prague','Собор','Cathedral','
 PL('Ясна Гура','Jasna Góra','Ченстохова','Częstochowa','Монастырь','Monastery','world',50.8131,19.0958),
 PL('Фатима','Fátima','Фатима','Fátima','Святилище','Shrine','world',39.6325,-8.6725),
 PL('Уппсала','Uppsala','Уппсала','Uppsala','Собор','Cathedral','world',59.8586,17.6339),
-/* США */
 PL('Св. Патрика NYC','St. Patrick','Нью-Йорк','New York','Собор','Cathedral','world',40.7586,-73.9758),
 PL('Вашингтонский','Washington','Вашингтон','Washington','Собор','Cathedral','world',38.9306,-77.0708)
 ];
-
 var DEEDS = [
 {id:'p1',ru:['Позвонить тому, с кем давно не говорил','Просто спросить, как дела.'],en:['Call someone you haven\'t talked to','Just ask how they are.']},
 {id:'p2',ru:['Помочь незнакомому человеку','Донести сумку, уступить место.'],en:['Help a stranger','Carry a bag.']},
@@ -562,7 +530,6 @@ var DEEDS = [
 {id:'p29',ru:['Посадить дерево','Вклад в будущее.'],en:['Plant a tree','Invest in the future.']},
 {id:'p30',ru:['Передать еду бездомному','Горячую еду.'],en:['Give food to homeless','Hot food.']}
 ];
-
 var BOOKS = [
 {id:'GEN',ru:'Бытие',en:'Genesis',ch:50,t:'OT'},{id:'EXO',ru:'Исход',en:'Exodus',ch:40,t:'OT'},
 {id:'LEV',ru:'Левит',en:'Leviticus',ch:27,t:'OT'},{id:'NUM',ru:'Числа',en:'Numbers',ch:36,t:'OT'},
@@ -599,34 +566,13 @@ var BOOKS = [
 {id:'PHM',ru:'Филимону',en:'Philemon',ch:1,t:'NT'},{id:'HEB',ru:'Евреям',en:'Hebrews',ch:13,t:'NT'},
 {id:'REV',ru:'Откровение',en:'Revelation',ch:22,t:'NT'}
 ];
-
-/* ===== СТЕЙТ ===== */
 var state={tab:'home',lang:'ru',story:{i:0,score:0,outcome:null,finished:false},qa:null,fMap:'all',fSaint:'all',diary:[],bBook:'LUK',bCh:1,bTxt:null,bLoad:false,week:'',deeds:{},fly:null};
 try{state.diary=JSON.parse(localStorage.getItem('put_diary')||'[]');}catch(e){}
-
-/* ===== ТЕМЫ, КРЕСТ, ЯЗЫК ===== */
 var T_KEY='put_th',L_KEY='put_lang',C_KEY='put_cross',crossIdx=0;
 var THEMES=['sky','cream','sepia','forest','night','dark'];
-function setTheme(th){
-  if(THEMES.indexOf(th)<0)th='sky';
-  document.documentElement.setAttribute('data-theme',th);
-  try{localStorage.setItem(T_KEY,th);}catch(e){}
-  var b=document.querySelectorAll('[data-th]');
-  for(var i=0;i<b.length;i++)b[i].classList.toggle('on',b[i].getAttribute('data-th')===th);
-}
-function setLang(l){
-  if(l!=='ru'&&l!=='en')l='ru';
-  state.lang=l;document.documentElement.setAttribute('lang',l);
-  try{localStorage.setItem(L_KEY,l);}catch(e){}
-  var b=document.getElementById('lang-btn');if(b)b.textContent=l==='ru'?'EN':'RU';
-}
-function setCross(i){
-  crossIdx=((i%CROSSES.length)+CROSSES.length)%CROSSES.length;
-  var s=document.getElementById('cross-sym');
-  if(s)s.textContent=CROSSES[crossIdx].s;
-  try{localStorage.setItem(C_KEY,String(crossIdx));}catch(e){}
-}
-
+function setTheme(th){if(THEMES.indexOf(th)<0)th='sky';document.documentElement.setAttribute('data-theme',th);try{localStorage.setItem(T_KEY,th);}catch(e){}var b=document.querySelectorAll('[data-th]');for(var i=0;i<b.length;i++)b[i].classList.toggle('on',b[i].getAttribute('data-th')===th);}
+function setLang(l){if(l!=='ru'&&l!=='en')l='ru';state.lang=l;document.documentElement.setAttribute('lang',l);try{localStorage.setItem(L_KEY,l);}catch(e){}var b=document.getElementById('lang-btn');if(b)b.textContent=l==='ru'?'EN':'RU';}
+function setCross(i){crossIdx=((i%CROSSES.length)+CROSSES.length)%CROSSES.length;var s=document.getElementById('cross-sym');if(s)s.textContent=CROSSES[crossIdx].s;try{localStorage.setItem(C_KEY,String(crossIdx));}catch(e){}}
 function T(){return TXT[state.lang];}
 function E(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
 function weekKey(){var d=new Date();d.setHours(0,0,0,0);d.setDate(d.getDate()+4-(d.getDay()||7));var ys=new Date(d.getFullYear(),0,1);var wk=Math.ceil((((d-ys)/86400000)+1)/7);return d.getFullYear()+'-W'+(wk<10?'0'+wk:wk);}
@@ -635,235 +581,32 @@ function weekDeeds(){var w=weekKey();var s=0;for(var i=0;i<w.length;i++)s=s*31+w
 function refreshWeek(){var w=weekKey();if(state.week!==w){state.week=w;try{state.deeds=JSON.parse(localStorage.getItem('put_deeds_'+w)||'{}');}catch(e){state.deeds={};}}}
 state.week=weekKey();
 try{state.deeds=JSON.parse(localStorage.getItem('put_deeds_'+state.week)||'{}');}catch(e){}
-
 var TABS=['home','story','bible','prayers','tips','sins','saints','qa','map','deeds','diary'];
-
-/* ===== ХЛЕБНЫЕ КРОШКИ ===== */
-function crumbs(items){
-  var h='<nav class="crumbs"><a href="#home">'+E(T().bcHome)+'</a>';
-  items.forEach(function(it,i){
-    h+='<span class="sep">›</span>';
-    if(i===items.length-1)h+='<span class="cur">'+E(it)+'</span>';
-    else h+='<a href="#'+it.tab+'">'+E(it)+'</a>';
-  });
-  return h+'</nav>';
-}
-
-/* ===== РЕНДЕРЫ ===== */
+function crumbs(items){var h='<nav class="crumbs"><a href="#home">'+E(T().bcHome)+'</a>';items.forEach(function(it,i){h+='<span class="sep">›</span>';if(i===items.length-1)h+='<span class="cur">'+E(it)+'</span>';else h+='<a href="#'+it.tab+'">'+E(it)+'</a>';});return h+'</nav>';}
 function rNav(){var n=T().nav;return TABS.map(function(id){return '<a href="#'+id+'" data-tab="'+id+'"'+(state.tab===id?' class="active"':'')+'>'+E(n[id])+'</a>';}).join('');}
-
-function rFooter(){
-  var f=T().footer;
-  return '<p>'+E(f[0])+'</p><p style="margin:14px 0;"><a class="btn support" href="https://www.donationalerts.com/r/karabaevvv" target="_blank" rel="noopener">'+E(T().support)+'</a></p><p><a href="#privacy">'+E(f[1])+'</a> · <a href="#404">'+E(f[2])+'</a></p><p style="margin-top:6px;font-size:.78rem">'+E(f[3])+'</p>';
-}
-
-function rHome(){
-  var H=T().home;
-  var cards=['story','bible','prayers','tips','sins','saints','qa','map','deeds','diary'];
-  return '<section class="hero"><div class="sec-title">'+E(H.k)+'</div><h1>'+E(H.t)+'</h1><p>'+E(H.s)+'</p></section><div class="sec-title">'+E(T().nav.home)+'</div><div class="grid">'+cards.map(function(id){
-    var c=H.cards[id];
-    return '<article class="card click" data-tab="'+id+'"><span class="ic">'+c[0]+'</span><h3>'+E(c[1])+'</h3><p>'+E(c[2])+'</p></article>';
-  }).join('')+'</div>';
-}
-
-function rStory(){
-  var s=STORY[state.lang],sc=state.story,S=T().story;
-  var c=crumbs([{label:S.crumb1,tab:'story'},{label:S.crumb2}]);
-  if(sc.finished){
-    return c+'<div class="scene" style="text-align:center"><div class="sec-title">'+E(S.fin)+'</div><h2>'+E(s.fin.title)+'</h2><p style="font-size:2rem;color:var(--gold);font-family:\'Cormorant Garamond\',serif">'+(sc.score>0?'+'+sc.score:sc.score)+'</p><p style="color:var(--soft)">'+E(S.score)+'</p><p style="font-style:italic">'+E(s.fin.refl)+'</p><p style="color:var(--gold)">'+E(s.fin.verse)+'</p><div style="display:flex;gap:8px;justify-content:center;margin-top:20px;flex-wrap:wrap"><button type="button" class="btn" data-act="restart">'+E(S.again)+'</button><button type="button" class="btn ghost" data-tab="bible">'+E(S.crumb1)+' →</button></div></div>';
-  }
-  var scene=s.scenes[sc.i];
-  var dots=s.scenes.map(function(_,i){return '<div style="width:8px;height:8px;border-radius:50%;background:'+(i<sc.i?'var(--gold-s)':i===sc.i?'var(--gold)':'var(--bg-2)')+'"></div>';}).join('');
-  var body=sc.outcome?'<div class="outcome">'+E(sc.outcome)+'</div><div style="text-align:right"><button type="button" class="btn" data-act="next">'+E(S.next)+'</button></div>':'<div>'+scene.c.map(function(o,i){return '<button type="button" class="choice" data-choice="'+i+'">'+E(o.t)+'</button>';}).join('')+'</div>';
-  return c+'<div style="max-width:700px;margin:0 auto"><div class="sec-title">'+E(s.sub)+'</div><h2 style="text-align:center">'+E(s.title)+'</h2><div style="display:flex;gap:6px;justify-content:center;margin:12px 0 20px">'+dots+'</div><div class="scene"><p class="scene-txt">'+(sc.i===0?E(s.intro)+'<br><br>':'')+E(scene.t)+'</p>'+body+'</div><p style="text-align:center;color:var(--soft);margin-top:14px">'+(sc.i+1)+' '+E(S.of)+' '+s.scenes.length+'</p></div>';
-}
-
-function rBible(){
-  var B=T().bible;
-  var cur=BOOKS.filter(function(b){return b.id===state.bBook;})[0]||BOOKS[0];
-  var bo='';
-  [['OT',B.ot],['NT',B.nt]].forEach(function(p){
-    bo+='<optgroup label="'+p[1]+'">';
-    BOOKS.filter(function(b){return b.t===p[0];}).forEach(function(b){bo+='<option value="'+b.id+'"'+(state.bBook===b.id?' selected':'')+'>'+E(b[state.lang])+'</option>';});
-    bo+='</optgroup>';
-  });
-  var co='';for(var i=1;i<=cur.ch;i++)co+='<option value="'+i+'"'+(state.bCh===i?' selected':'')+'>'+E(B.ch)+' '+i+'</option>';
-  var txt='';
-  if(state.bLoad)txt='<div class="loading">'+E(B.loading)+'</div>';
-  else if(state.bTxt)txt='<div class="b-text">'+state.bTxt+'</div>';
-  else txt='<p style="color:var(--soft)">'+E(B.pick)+'</p>';
-  return crumbs([{label:B.title,tab:'bible'}])+'<section class="hero" style="padding:16px 0"><h1>'+E(B.title)+'</h1><p>'+E(B.sub)+'</p></section><div class="bible-box"><div class="sel-row"><select id="bBook">'+bo+'</select><select id="bCh">'+co+'</select><button type="button" class="btn" id="bLoad">'+E(B.refresh)+'</button></div><div id="bContent">'+txt+'</div><div style="display:flex;justify-content:space-between;margin-top:14px;flex-wrap:wrap;gap:8px"><button type="button" class="btn ghost small" data-bnav="prev">'+E(B.prev)+'</button><button type="button" class="btn ghost small" data-bnav="next">'+E(B.next)+'</button></div></div>';
-}
-
-function rPrayers(){
-  var P=T().prayers;
-  var h=crumbs([{label:P.title,tab:'prayers'}])+'<section class="hero" style="padding:16px 0"><h1>'+E(P.title)+'</h1><p>'+E(P.sub)+'</p></section>';
-  PRAYERS[state.lang].forEach(function(p){h+='<div class="prayer"><h3>'+E(p.title)+'</h3><div class="txt">'+E(p.txt)+'</div><div class="note">'+E(p.note)+'</div></div>';});
-  h+='<p style="color:var(--soft);margin-top:14px;font-size:.85rem">'+E(P.note)+'</p>';
-  return h;
-}
-
-function rTips(){
-  var P=T().tips;
-  var h=crumbs([{label:P.title,tab:'tips'}])+'<section class="hero" style="padding:16px 0"><h1>'+E(P.title)+'</h1><p>'+E(P.sub)+'</p></section>';
-  TIPS[state.lang].forEach(function(t){h+='<div class="tip"><div class="em">'+t.em+'</div><div><h4>'+E(t.title)+'</h4><p>'+E(t.txt)+'</p></div></div>';});
-  return h;
-}
-
-function rSins(){
-  var S=T().sins;
-  var h=crumbs([{label:S.title,tab:'sins'}])+'<section class="hero" style="padding:16px 0"><h1>'+E(S.title)+'</h1><p>'+E(S.sub)+'</p></section>';
-  h+='<div class="callout"><p style="margin:0">'+E(S.disc)+'</p></div>';
-  h+='<div class="sec-title">'+E(S.deadly)+'</div><p style="color:var(--soft);margin-bottom:12px">'+E(S.deadlyIntro)+'</p>';
-  DEADLY[state.lang].forEach(function(d){h+='<div class="d-sin"><div class="ic">'+d.ic+'</div><div><h4>'+E(d.t)+' → <span style="color:var(--green)">'+E(d.v)+'</span></h4><p>'+E(d.d)+'</p></div></div>';});
-  h+='<div class="sec-title">'+E(S.principles)+'</div>';
-  PRINCIPLES[state.lang].forEach(function(p){h+='<div class="principle"><h4>'+E(p.title)+'</h4><p>'+E(p.txt)+'</p><p style="color:var(--gold);font-style:italic;margin-top:4px;font-size:.85rem">'+E(p.verse)+'</p></div>';});
-  h+='<div class="sec-title">'+E(S.lust)+'</div><p style="color:var(--soft);margin-bottom:12px">'+E(S.lustIntro)+'</p>';
-  LUST[state.lang].forEach(function(s,i){h+='<div class="step"><div class="n">'+(i+1)+'</div><div><h4>'+E(s.title)+'</h4><p>'+E(s.txt)+'</p></div></div>';});
-  h+='<div class="sec-title">'+E(S.others)+'</div>';
-  OTHERS[state.lang].forEach(function(p){h+='<div class="principle"><h4>'+E(p.title)+'</h4><p>'+E(p.txt)+'</p></div>';});
-  h+='<div class="sec-title">'+E(S.today)+'</div>';
-  CHECKLIST[state.lang].forEach(function(c){h+='<div class="principle" style="padding-left:30px;position:relative"><span style="position:absolute;left:10px;top:12px;color:var(--gold)">☐</span><p style="margin:0">'+E(c)+'</p></div>';});
-  h+='<div class="sec-title">'+E(S.help)+'</div><div class="callout warn"><h3 style="margin-top:0">'+E(S.helpTitle)+'</h3><ul style="padding-left:18px;margin:0">';
-  HELP[state.lang].forEach(function(x){h+='<li style="color:var(--soft);margin-bottom:4px">'+E(x)+'</li>';});
-  h+='</ul></div><div class="sec-title">'+E(S.readings)+'</div><ul style="color:var(--soft);padding-left:18px">';
-  READINGS[state.lang].forEach(function(x){h+='<li>'+E(x)+'</li>';});
-  h+='</ul><p style="color:var(--soft);margin-top:14px;font-size:.85rem">'+E(S.note)+'</p>';
-  return h;
-}
-
-function rSaints(){
-  var S=T().saints;
-  var filters=['all','svyatitel','prepodobny','blazhennaya','muchenik','apostol'];
-  var list=SAINTS[state.lang].filter(function(s){return state.fSaint==='all'||s.rk===state.fSaint;});
-  var h=crumbs([{label:S.title,tab:'saints'}])+'<section class="hero" style="padding:16px 0"><h1>'+E(S.title)+'</h1><p>'+E(S.sub)+'</p></section><div class="filters">'+filters.map(function(id){return '<button type="button" class="chip '+(state.fSaint===id?'on':'')+'" data-sf="'+id+'">'+E(S[id]||id)+'</button>';}).join('')+'</div>';
-  h+='<div class="grid">';
-  list.forEach(function(s){
-    h+='<div class="card">'+(s.img?'<img src="'+s.img+'" alt="'+E(s.n)+'" class="saint-img" loading="lazy" onerror="this.style.display=\'none\'">':'')+'<div style="display:flex;gap:6px;align-items:baseline;flex-wrap:wrap;margin-bottom:4px"><span class="rank">'+E(s.r)+'</span><span class="years">'+E(s.y)+'</span></div><h3>'+E(s.n)+'</h3><p style="font-size:.9rem;margin-bottom:6px">'+E(s.sh)+'</p><div class="smeta"><div><b>'+E(S.relics)+':</b> '+E(s.rel)+'</div><div><b>'+E(S.mem)+':</b> '+E(s.mem)+'</div><div><b>'+E(S.helpW)+':</b> '+E(s.help)+'</div></div><div style="margin-top:10px"><button type="button" class="btn ghost small" data-saint-map="'+s.lat+','+s.lng+'" data-saint-name="'+E(s.n)+'">'+E(S.showMap)+'</button></div></div>';
-  });
-  h+='</div>';
-  return h;
-}
-
-function rQA(){
-  var Q=T().qa;
-  var h=crumbs([{label:Q.title,tab:'qa'}])+'<section class="hero" style="padding:16px 0"><h1>'+E(Q.title)+'</h1><p>'+E(Q.sub)+'</p></section>';
-  QUESTIONS[state.lang].forEach(function(it,i){
-    var open=state.qa===i;
-    h+='<div class="qa-item'+(open?' open':'')+'"><button type="button" class="q" data-qa="'+i+'">'+E(it.q)+'</button><div class="a"><p>'+E(it.a)+'</p></div></div>';
-  });
-  return h;
-}
-
-function rMap(){
-  var M=T().map;
-  var filters=['all','trad','athos','world'];
-  var list=PLACES.filter(function(p){return state.fMap==='all'||p.type===state.fMap;});
-  return crumbs([{label:M.title,tab:'map'}])+'<section class="hero" style="padding:16px 0"><h1>'+E(M.title)+'</h1><p>'+E(M.sub)+'</p></section><div id="map"></div><div class="filters">'+filters.map(function(id){return '<button type="button" class="chip '+(state.fMap===id?'on':'')+'" data-mf="'+id+'">'+E(M[id]||id)+'</button>';}).join('')+'</div><div class="grid">'+list.map(function(p){return '<div class="card"><h3>'+E(p.name[state.lang])+'</h3><p style="color:var(--soft);font-size:.9rem;margin-bottom:8px"><strong>'+E(p.city[state.lang])+'</strong><br>'+E(p.format[state.lang])+'</p><button type="button" class="btn ghost small" data-maps-lat="'+p.lat+'" data-maps-lng="'+p.lng+'">'+E(M.route)+'</button></div>';}).join('')+'</div>';
-}
-
-function rDeeds(){
-  refreshWeek();
-  var D=T().deeds;
-  var ds=weekDeeds();
-  var done=ds.filter(function(d){return state.deeds[d.id];}).length;
-  var pct=Math.round(done/ds.length*100);
-  var h=crumbs([{label:D.title,tab:'deeds'}])+'<section class="hero" style="padding:16px 0"><span style="display:inline-block;background:var(--blue-s);color:var(--blue);padding:3px 10px;border-radius:999px;font-size:.78rem;font-weight:600;margin-bottom:8px">'+E(D.week)+' · '+state.week+'</span><h1>'+E(D.title)+'</h1><p>'+E(D.sub)+'</p></section><div class="bar"><div style="width:'+pct+'%"></div></div><p style="text-align:center;color:var(--soft);margin-bottom:14px">'+done+' '+E(D.of)+' '+ds.length+' · '+pct+'%</p>';
-  ds.forEach(function(d){
-    var ck=state.deeds[d.id],info=d[state.lang];
-    h+='<label class="deed'+(ck?' done':'')+'"><input type="checkbox" data-deed="'+d.id+'"'+(ck?' checked':'')+'><span class="deed-txt"><strong>'+E(info[0])+'</strong><span>'+E(info[1])+'</span></span></label>';
-  });
-  if(done===ds.length)h+='<div class="card" style="text-align:center;border-color:var(--green);margin-top:16px"><h3>'+E(D.done)+'</h3></div>';
-  return h;
-}
-
-function rDiary(){
-  var D=T().diary;
-  var h=crumbs([{label:D.title,tab:'diary'}])+'<section class="hero" style="padding:16px 0"><h1>'+E(D.title)+'</h1><p>'+E(D.sub)+'</p></section><textarea id="dIn" placeholder="'+E(D.ph)+'"></textarea><div style="text-align:right;margin-top:8px"><button type="button" class="btn" data-act="saveDiary">'+E(D.save)+'</button></div><div class="sec-title">'+E(D.notes)+'</div>';
-  if(state.diary.length===0)h+='<p style="color:var(--soft)">'+E(D.empty)+'</p>';
-  else state.diary.slice().reverse().forEach(function(e){h+='<div class="entry"><div class="meta">'+E(e.date)+'</div><div>'+E(e.text).replace(/\n/g,'<br>')+'</div></div>';});
-  return h;
-}
-
-function r404(){
-  var N=T().nf;
-  return crumbs([{label:N.title}])+'<div class="notfound" style="text-align:center"><div style="font-family:\'Cormorant Garamond\',serif;font-size:6rem;line-height:1;color:var(--gold-s)">404</div><h1>'+E(N.title)+'</h1><p style="color:var(--soft)">'+E(N.sub)+'</p><p style="margin-top:20px"><a class="btn" href="#home">'+E(N.home)+'</a></p></div>';
-}
-
-function rPrivacy(){
-  var P=T().privacy;
-  return crumbs([{label:P.title}])+'<div class="policy"><h2>'+E(P.title)+'</h2><p>'+E(P.intro)+'</p><h3>1. '+E(P.l1)+'</h3><ul style="padding-left:18px;color:var(--soft)"><li>'+E(P.l2)+'</li><li>'+E(P.l3)+'</li><li>'+E(P.l4)+'</li></ul><h3 style="margin-top:14px">2. '+E(P.l1)+'</h3><p style="color:var(--soft)">Никак.</p></div>';
-}
-
-/* ===== КАРТА ===== */
+function rFooter(){var f=T().footer;return '<p>'+E(f[0])+'</p><p style="margin:16px 0;"><a class="btn support" href="https://www.donationalerts.com/r/karabaevvv" target="_blank" rel="noopener">'+E(T().support)+'</a></p><p><a href="#privacy">'+E(f[1])+'</a> · <a href="#404">'+E(f[2])+'</a></p><p style="margin-top:8px;font-size:.88rem">'+E(f[3])+'</p>';}
+function rHome(){var H=T().home;var cards=['story','bible','prayers','tips','sins','saints','qa','map','deeds','diary'];return '<section class="hero"><div class="sec-title">'+E(H.k)+'</div><h1>'+E(H.t)+'</h1><p>'+E(H.s)+'</p></section><div class="sec-title">'+E(T().nav.home)+'</div><div class="grid">'+cards.map(function(id){var c=H.cards[id];return '<article class="card click" data-tab="'+id+'"><span class="ic">'+c[0]+'</span><h3>'+E(c[1])+'</h3><p>'+E(c[2])+'</p></article>';}).join('')+'</div>';}
+function rStory(){var s=STORY[state.lang],sc=state.story,S=T().story;var c=crumbs([{label:S.crumb1,tab:'story'},{label:S.crumb2}]);if(sc.finished){return c+'<div class="scene" style="text-align:center"><div class="sec-title">'+E(S.fin)+'</div><h2>'+E(s.fin.title)+'</h2><p style="font-size:2.4rem;color:var(--gold);font-family:\'Cormorant Garamond\',serif">'+(sc.score>0?'+'+sc.score:sc.score)+'</p><p style="color:var(--soft)">'+E(S.score)+'</p><p style="font-style:italic;font-size:1.1rem">'+E(s.fin.refl)+'</p><p style="color:var(--gold);font-size:1.1rem">'+E(s.fin.verse)+'</p><div style="display:flex;gap:10px;justify-content:center;margin-top:24px;flex-wrap:wrap"><button type="button" class="btn" data-act="restart">'+E(S.again)+'</button><button type="button" class="btn ghost" data-tab="bible">'+E(S.crumb1)+' →</button></div></div>';}var scene=s.scenes[sc.i];var dots=s.scenes.map(function(_,i){return '<div style="width:10px;height:10px;border-radius:50%;background:'+(i<sc.i?'var(--gold-s)':i===sc.i?'var(--gold)':'var(--bg-2)')+'"></div>';}).join('');var body=sc.outcome?'<div class="outcome">'+E(sc.outcome)+'</div><div style="text-align:right"><button type="button" class="btn" data-act="next">'+E(S.next)+'</button></div>':'<div>'+scene.c.map(function(o,i){return '<button type="button" class="choice" data-choice="'+i+'">'+E(o.t)+'</button>';}).join('')+'</div>';return c+'<div style="max-width:720px;margin:0 auto"><div class="sec-title">'+E(s.sub)+'</div><h2 style="text-align:center">'+E(s.title)+'</h2><div style="display:flex;gap:8px;justify-content:center;margin:14px 0 22px">'+dots+'</div><div class="scene"><p class="scene-txt">'+(sc.i===0?E(s.intro)+'<br><br>':'')+E(scene.t)+'</p>'+body+'</div><p style="text-align:center;color:var(--soft);margin-top:16px;font-size:1rem">'+(sc.i+1)+' '+E(S.of)+' '+s.scenes.length+'</p></div>';}
+function rBible(){var B=T().bible;var cur=BOOKS.filter(function(b){return b.id===state.bBook;})[0]||BOOKS[0];var bo='';[['OT',B.ot],['NT',B.nt]].forEach(function(p){bo+='<optgroup label="'+p[1]+'">';BOOKS.filter(function(b){return b.t===p[0];}).forEach(function(b){bo+='<option value="'+b.id+'"'+(state.bBook===b.id?' selected':'')+'>'+E(b[state.lang])+'</option>';});bo+='</optgroup>';});var co='';for(var i=1;i<=cur.ch;i++)co+='<option value="'+i+'"'+(state.bCh===i?' selected':'')+'>'+E(B.ch)+' '+i+'</option>';var txt='';if(state.bLoad)txt='<div class="loading">'+E(B.loading)+'</div>';else if(state.bTxt)txt='<div class="b-text">'+state.bTxt+'</div>';else txt='<p style="color:var(--soft)">'+E(B.pick)+'</p>';return crumbs([{label:B.title,tab:'bible'}])+'<section class="hero" style="padding:20px 0"><h1>'+E(B.title)+'</h1><p>'+E(B.sub)+'</p></section><div class="bible-box"><div class="sel-row"><select id="bBook">'+bo+'</select><select id="bCh">'+co+'</select><button type="button" class="btn" id="bLoad">'+E(B.refresh)+'</button></div><div id="bContent">'+txt+'</div><div style="display:flex;justify-content:space-between;margin-top:16px;flex-wrap:wrap;gap:10px"><button type="button" class="btn ghost small" data-bnav="prev">'+E(B.prev)+'</button><button type="button" class="btn ghost small" data-bnav="next">'+E(B.next)+'</button></div></div>';}
+function rPrayers(){var P=T().prayers;var h=crumbs([{label:P.title,tab:'prayers'}])+'<section class="hero" style="padding:20px 0"><h1>'+E(P.title)+'</h1><p>'+E(P.sub)+'</p></section>';PRAYERS[state.lang].forEach(function(p){h+='<div class="prayer"><h3>'+E(p.title)+'</h3><div class="txt">'+E(p.txt)+'</div><div class="note">'+E(p.note)+'</div></div>';});h+='<p style="color:var(--soft);margin-top:16px;font-size:.94rem">'+E(P.note)+'</p>';return h;}
+function rTips(){var P=T().tips;var h=crumbs([{label:P.title,tab:'tips'}])+'<section class="hero" style="padding:20px 0"><h1>'+E(P.title)+'</h1><p>'+E(P.sub)+'</p></section>';TIPS[state.lang].forEach(function(t){h+='<div class="tip"><div class="em">'+t.em+'</div><div><h4>'+E(t.title)+'</h4><p>'+E(t.txt)+'</p></div></div>';});return h;}
+function rSins(){var S=T().sins;var h=crumbs([{label:S.title,tab:'sins'}])+'<section class="hero" style="padding:20px 0"><h1>'+E(S.title)+'</h1><p>'+E(S.sub)+'</p></section>';h+='<div class="callout"><p style="margin:0">'+E(S.disc)+'</p></div>';h+='<div class="sec-title">'+E(S.deadly)+'</div><p style="color:var(--soft);margin-bottom:14px">'+E(S.deadlyIntro)+'</p>';DEADLY[state.lang].forEach(function(d){h+='<div class="d-sin"><div class="ic">'+d.ic+'</div><div><h4>'+E(d.t)+' → <span style="color:var(--green)">'+E(d.v)+'</span></h4><p>'+E(d.d)+'</p></div></div>';});h+='<div class="sec-title">'+E(S.principles)+'</div>';PRINCIPLES[state.lang].forEach(function(p){h+='<div class="principle"><h4>'+E(p.title)+'</h4><p>'+E(p.txt)+'</p><p style="color:var(--gold);font-style:italic;margin-top:6px;font-size:.94rem">'+E(p.verse)+'</p></div>';});h+='<div class="sec-title">'+E(S.lust)+'</div><p style="color:var(--soft);margin-bottom:14px">'+E(S.lustIntro)+'</p>';LUST[state.lang].forEach(function(s,i){h+='<div class="step"><div class="n">'+(i+1)+'</div><div><h4>'+E(s.title)+'</h4><p>'+E(s.txt)+'</p></div></div>';});h+='<div class="sec-title">'+E(S.others)+'</div>';OTHERS[state.lang].forEach(function(p){h+='<div class="principle"><h4>'+E(p.title)+'</h4><p>'+E(p.txt)+'</p></div>';});h+='<div class="sec-title">'+E(S.today)+'</div>';CHECKLIST[state.lang].forEach(function(c){h+='<div class="principle" style="padding-left:34px;position:relative"><span style="position:absolute;left:12px;top:14px;color:var(--gold);font-size:1.2rem">☐</span><p style="margin:0">'+E(c)+'</p></div>';});h+='<div class="sec-title">'+E(S.help)+'</div><div class="callout warn"><h3 style="margin-top:0">'+E(S.helpTitle)+'</h3><ul style="padding-left:20px;margin:0">';HELP[state.lang].forEach(function(x){h+='<li style="color:var(--soft);margin-bottom:6px">'+E(x)+'</li>';});h+='</ul></div><div class="sec-title">'+E(S.readings)+'</div><ul style="color:var(--soft);padding-left:20px">';READINGS[state.lang].forEach(function(x){h+='<li style="margin-bottom:6px">'+E(x)+'</li>';});h+='</ul><p style="color:var(--soft);margin-top:16px;font-size:.94rem">'+E(S.note)+'</p>';return h;}
+function rSaints(){var S=T().saints;var filters=['all','svyatitel','prepodobny','blazhennaya','muchenik','apostol'];var list=SAINTS[state.lang].filter(function(s){return state.fSaint==='all'||s.rk===state.fSaint;});var h=crumbs([{label:S.title,tab:'saints'}])+'<section class="hero" style="padding:20px 0"><h1>'+E(S.title)+'</h1><p>'+E(S.sub)+'</p></section><div class="filters">'+filters.map(function(id){return '<button type="button" class="chip '+(state.fSaint===id?'on':'')+'" data-sf="'+id+'">'+E(S[id]||id)+'</button>';}).join('')+'</div>';h+='<div class="grid">';list.forEach(function(s){h+='<div class="card">'+(s.img?'<img src="'+s.img+'" alt="'+E(s.n)+'" class="saint-img" loading="lazy" onerror="this.style.display=\'none\'">':'')+'<div style="display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;margin-bottom:6px"><span class="rank">'+E(s.r)+'</span><span class="years">'+E(s.y)+'</span></div><h3>'+E(s.n)+'</h3><p style="font-size:1rem;margin-bottom:8px">'+E(s.sh)+'</p><div class="smeta"><div><b>'+E(S.relics)+':</b> '+E(s.rel)+'</div><div><b>'+E(S.mem)+':</b> '+E(s.mem)+'</div><div><b>'+E(S.helpW)+':</b> '+E(s.help)+'</div></div><div style="margin-top:12px"><button type="button" class="btn ghost small" data-saint-map="'+s.lat+','+s.lng+'" data-saint-name="'+E(s.n)+'">'+E(S.showMap)+'</button></div></div>';});h+='</div>';return h;}
+function rQA(){var Q=T().qa;var h=crumbs([{label:Q.title,tab:'qa'}])+'<section class="hero" style="padding:20px 0"><h1>'+E(Q.title)+'</h1><p>'+E(Q.sub)+'</p></section>';QUESTIONS[state.lang].forEach(function(it,i){var open=state.qa===i;h+='<div class="qa-item'+(open?' open':'')+'"><button type="button" class="q" data-qa="'+i+'">'+E(it.q)+'</button><div class="a"><p>'+E(it.a)+'</p></div></div>';});return h;}
+function rMap(){var M=T().map;var filters=['all','trad','athos','world'];var list=PLACES.filter(function(p){return state.fMap==='all'||p.type===state.fMap;});return crumbs([{label:M.title,tab:'map'}])+'<section class="hero" style="padding:20px 0"><h1>'+E(M.title)+'</h1><p>'+E(M.sub)+'</p></section><div id="map"></div><div class="filters">'+filters.map(function(id){return '<button type="button" class="chip '+(state.fMap===id?'on':'')+'" data-mf="'+id+'">'+E(M[id]||id)+'</button>';}).join('')+'</div><div class="grid">'+list.map(function(p){return '<div class="card"><h3>'+E(p.name[state.lang])+'</h3><p style="color:var(--soft);font-size:1rem;margin-bottom:10px"><strong>'+E(p.city[state.lang])+'</strong><br>'+E(p.format[state.lang])+'</p><button type="button" class="btn ghost small" data-maps-lat="'+p.lat+'" data-maps-lng="'+p.lng+'">'+E(M.route)+'</button></div>';}).join('')+'</div>';}
+function rDeeds(){refreshWeek();var D=T().deeds;var ds=weekDeeds();var done=ds.filter(function(d){return state.deeds[d.id];}).length;var pct=Math.round(done/ds.length*100);var h=crumbs([{label:D.title,tab:'deeds'}])+'<section class="hero" style="padding:20px 0"><span style="display:inline-block;background:var(--blue-s);color:var(--blue);padding:4px 12px;border-radius:999px;font-size:.85rem;font-weight:700;margin-bottom:10px">'+E(D.week)+' · '+state.week+'</span><h1>'+E(D.title)+'</h1><p>'+E(D.sub)+'</p></section><div class="bar"><div style="width:'+pct+'%"></div></div><p style="text-align:center;color:var(--soft);margin-bottom:16px;font-size:1rem">'+done+' '+E(D.of)+' '+ds.length+' · '+pct+'%</p>';ds.forEach(function(d){var ck=state.deeds[d.id],info=d[state.lang];h+='<label class="deed'+(ck?' done':'')+'"><input type="checkbox" data-deed="'+d.id+'"'+(ck?' checked':'')+'><span class="deed-txt"><strong>'+E(info[0])+'</strong><span>'+E(info[1])+'</span></span></label>';});if(done===ds.length)h+='<div class="card" style="text-align:center;border-color:var(--green);margin-top:20px"><h3>'+E(D.done)+'</h3></div>';return h;}
+function rDiary(){var D=T().diary;var h=crumbs([{label:D.title,tab:'diary'}])+'<section class="hero" style="padding:20px 0"><h1>'+E(D.title)+'</h1><p>'+E(D.sub)+'</p></section><textarea id="dIn" placeholder="'+E(D.ph)+'"></textarea><div style="text-align:right;margin-top:10px"><button type="button" class="btn" data-act="saveDiary">'+E(D.save)+'</button></div><div class="sec-title">'+E(D.notes)+'</div>';if(state.diary.length===0)h+='<p style="color:var(--soft)">'+E(D.empty)+'</p>';else state.diary.slice().reverse().forEach(function(e){h+='<div class="entry"><div class="meta">'+E(e.date)+'</div><div>'+E(e.text).replace(/\n/g,'<br>')+'</div></div>';});return h;}
+function r404(){var N=T().nf;return crumbs([{label:N.title}])+'<div class="notfound" style="text-align:center"><div style="font-family:\'Cormorant Garamond\',serif;font-size:7rem;line-height:1;color:var(--gold-s)">404</div><h1>'+E(N.title)+'</h1><p style="color:var(--soft);font-size:1.1rem">'+E(N.sub)+'</p><p style="margin-top:24px"><a class="btn" href="#home">'+E(N.home)+'</a></p></div>';}
+function rPrivacy(){var P=T().privacy;return crumbs([{label:P.title}])+'<div class="policy"><h2>'+E(P.title)+'</h2><p>'+E(P.intro)+'</p><h3 style="margin-top:16px">1. '+E(P.l1)+'</h3><ul style="padding-left:20px;color:var(--soft)"><li>'+E(P.l2)+'</li><li>'+E(P.l3)+'</li><li>'+E(P.l4)+'</li></ul></div>';}
 var lmap=null;
 function openMaps(lat,lng){window.open('https://www.google.com/maps/dir/?api=1&destination='+lat+','+lng,'_blank','noopener');}
-function flyTo(lat,lng,html){
-  if(!lmap)return;
-  lmap.flyTo([lat,lng],13,{duration:1.4});
-  setTimeout(function(){L.popup().setLatLng([lat,lng]).setContent(html).openOn(lmap);},800);
-}
-function initMap(){
-  var el=document.getElementById('map');
-  if(!el||!window.L)return;
-  if(lmap){try{lmap.remove();}catch(e){}lmap=null;}
-  lmap=L.map('map').setView([40,20],2);
-  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'© OpenStreetMap',maxZoom:18}).addTo(lmap);
-  var M=T().map;
-  var list=PLACES.filter(function(p){return state.fMap==='all'||p.type===state.fMap;});
-  var bounds=[];
-  list.forEach(function(p){
-    var html='<div style="font-family:Inter,sans-serif;min-width:160px"><strong>'+E(p.name[state.lang])+'</strong><br>'+E(p.city[state.lang])+'<br><em>'+E(p.format[state.lang])+'</em><br><button type="button" data-maps-lat="'+p.lat+'" data-maps-lng="'+p.lng+'" style="margin-top:6px;padding:5px 10px;border-radius:6px;background:#2f4a6b;color:#fff;border:none;cursor:pointer;font:inherit;font-size:.8rem">'+E(M.route)+'</button></div>';
-    var m=L.marker([p.lat,p.lng]).addTo(lmap);
-    m.bindPopup(html);
-    m.on('popupopen',function(e){
-      var btn=e.popup.getElement().querySelector('[data-maps-lat]');
-      if(btn){L.DomEvent.disableClickPropagation(btn);btn.addEventListener('click',function(ev){ev.preventDefault();ev.stopPropagation();openMaps(btn.getAttribute('data-maps-lat'),btn.getAttribute('data-maps-lng'));});}
-    });
-    bounds.push([p.lat,p.lng]);
-  });
-  if(bounds.length)lmap.fitBounds(bounds,{padding:[30,30]});
-}
-
-/* ===== БИБЛИЯ ===== */
-function loadChapter(book,ch){
-  state.bLoad=true;state.bTxt=null;render();
-  var tr=state.lang==='en'?'web':'synodal';
-  fetch('https://bible-api.com/data/'+tr+'/'+book+'/'+ch)
-    .then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json();})
-    .then(function(d){
-      var v=d.verses||d;
-      if(!Array.isArray(v)||!v.length)throw new Error('Empty');
-      state.bTxt=v.map(function(x){return '<span class="v">'+(x.verse||'')+'</span>'+E(String(x.text||'').replace(/\n/g,' ').trim());}).join(' ');
-      state.bLoad=false;render();
-    })
-    .catch(function(err){state.bLoad=false;state.bTxt='<p style="color:var(--soft)">'+E(T().bible.fail)+' ('+E(err.message)+')</p>';render();});
-}
-function navChapter(dir){
-  var idx=-1;for(var i=0;i<BOOKS.length;i++)if(BOOKS[i].id===state.bBook){idx=i;break;}
-  if(idx<0)idx=0;
-  var cur=BOOKS[idx];
-  if(dir==='prev'){if(state.bCh>1)state.bCh--;else if(idx>0){state.bBook=BOOKS[idx-1].id;state.bCh=BOOKS[idx-1].ch;}else return;}
-  else{if(state.bCh<cur.ch)state.bCh++;else if(idx<BOOKS.length-1){state.bBook=BOOKS[idx+1].id;state.bCh=1;}else return;}
-  loadChapter(state.bBook,state.bCh);
-}
-
-/* ===== ГЛАВНЫЙ РЕНДЕР ===== */
+function flyTo(lat,lng,html){if(!lmap)return;lmap.flyTo([lat,lng],13,{duration:1.4});setTimeout(function(){L.popup().setLatLng([lat,lng]).setContent(html).openOn(lmap);},800);}
+function initMap(){var el=document.getElementById('map');if(!el||!window.L)return;if(lmap){try{lmap.remove();}catch(e){}lmap=null;}lmap=L.map('map').setView([40,20],2);L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'© OpenStreetMap',maxZoom:18}).addTo(lmap);var M=T().map;var list=PLACES.filter(function(p){return state.fMap==='all'||p.type===state.fMap;});var bounds=[];list.forEach(function(p){var html='<div style="font-family:Inter,sans-serif;min-width:170px;font-size:14px"><strong>'+E(p.name[state.lang])+'</strong><br>'+E(p.city[state.lang])+'<br><em>'+E(p.format[state.lang])+'</em><br><button type="button" data-maps-lat="'+p.lat+'" data-maps-lng="'+p.lng+'" style="margin-top:8px;padding:6px 12px;border-radius:6px;background:#2f4a6b;color:#fff;border:none;cursor:pointer;font:inherit;font-size:.9rem">'+E(M.route)+'</button></div>';var m=L.marker([p.lat,p.lng]).addTo(lmap);m.bindPopup(html);m.on('popupopen',function(e){var btn=e.popup.getElement().querySelector('[data-maps-lat]');if(btn){L.DomEvent.disableClickPropagation(btn);btn.addEventListener('click',function(ev){ev.preventDefault();ev.stopPropagation();openMaps(btn.getAttribute('data-maps-lat'),btn.getAttribute('data-maps-lng'));});}});bounds.push([p.lat,p.lng]);});if(bounds.length)lmap.fitBounds(bounds,{padding:[30,30]});}
+function loadChapter(book,ch){state.bLoad=true;state.bTxt=null;render();var tr=state.lang==='en'?'web':'synodal';fetch('https://bible-api.com/data/'+tr+'/'+book+'/'+ch).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json();}).then(function(d){var v=d.verses||d;if(!Array.isArray(v)||!v.length)throw new Error('Empty');state.bTxt=v.map(function(x){return '<span class="v">'+(x.verse||'')+'</span>'+E(String(x.text||'').replace(/\n/g,' ').trim());}).join(' ');state.bLoad=false;render();}).catch(function(err){state.bLoad=false;state.bTxt='<p style="color:var(--soft)">'+E(T().bible.fail)+' ('+E(err.message)+')</p>';render();});}
+function navChapter(dir){var idx=-1;for(var i=0;i<BOOKS.length;i++)if(BOOKS[i].id===state.bBook){idx=i;break;}if(idx<0)idx=0;var cur=BOOKS[idx];if(dir==='prev'){if(state.bCh>1)state.bCh--;else if(idx>0){state.bBook=BOOKS[idx-1].id;state.bCh=BOOKS[idx-1].ch;}else return;}else{if(state.bCh<cur.ch)state.bCh++;else if(idx<BOOKS.length-1){state.bBook=BOOKS[idx+1].id;state.bCh=1;}else return;}loadChapter(state.bBook,state.bCh);}
 var prevTab=null;
-function render(){
-  refreshWeek();
-  document.getElementById('nav').innerHTML=rNav();
-  var app=document.getElementById('app');
-  var map={home:rHome,story:rStory,bible:rBible,prayers:rPrayers,tips:rTips,sins:rSins,saints:rSaints,qa:rQA,map:rMap,deeds:rDeeds,diary:rDiary,privacy:rPrivacy,'404':r404};
-  app.innerHTML=(map[state.tab]||r404)();
-  document.getElementById('footer').innerHTML=rFooter();
-  if(prevTab!==state.tab){window.scrollTo({top:0,behavior:'smooth'});prevTab=state.tab;}
-  if(state.tab==='map'){setTimeout(function(){initMap();if(state.fly){var p=state.fly;state.fly=null;setTimeout(function(){var M=T().map;var html='<div style="font-family:Inter,sans-serif;min-width:160px"><strong>'+E(p.name)+'</strong><br><button type="button" data-maps-lat="'+p.lat+'" data-maps-lng="'+p.lng+'" style="margin-top:6px;padding:5px 10px;border-radius:6px;background:#2f4a6b;color:#fff;border:none;cursor:pointer;font:inherit;font-size:.8rem">'+E(M.route)+'</button></div>';flyTo(p.lat,p.lng,html);},100);}},50);}
-  if(state.tab==='bible'&&!state.bTxt&&!state.bLoad){setTimeout(function(){loadChapter(state.bBook,state.bCh);},100);}
-}
+function render(){refreshWeek();document.getElementById('nav').innerHTML=rNav();var app=document.getElementById('app');var map={home:rHome,story:rStory,bible:rBible,prayers:rPrayers,tips:rTips,sins:rSins,saints:rSaints,qa:rQA,map:rMap,deeds:rDeeds,diary:rDiary,privacy:rPrivacy,'404':r404};app.innerHTML=(map[state.tab]||r404)();document.getElementById('footer').innerHTML=rFooter();if(prevTab!==state.tab){window.scrollTo({top:0,behavior:'smooth'});prevTab=state.tab;}if(state.tab==='map'){setTimeout(function(){initMap();if(state.fly){var p=state.fly;state.fly=null;setTimeout(function(){var M=T().map;var html='<div style="font-family:Inter,sans-serif;min-width:170px;font-size:14px"><strong>'+E(p.name)+'</strong><br><button type="button" data-maps-lat="'+p.lat+'" data-maps-lng="'+p.lng+'" style="margin-top:8px;padding:6px 12px;border-radius:6px;background:#2f4a6b;color:#fff;border:none;cursor:pointer;font:inherit;font-size:.9rem">'+E(M.route)+'</button></div>';flyTo(p.lat,p.lng,html);},100);}},50);}if(state.tab==='bible'&&!state.bTxt&&!state.bLoad){setTimeout(function(){loadChapter(state.bBook,state.bCh);},100);}}
 function go(tab){state.tab=tab;try{history.replaceState(null,'','#'+tab);}catch(e){}render();}
-
-/* ===== СОБЫТИЯ ===== */
 document.addEventListener('click',function(e){
   if(e.target.closest('#cross-btn')){e.preventDefault();e.stopPropagation();setCross(crossIdx+1);return;}
   if(e.target.id==='lang-btn'){e.preventDefault();e.stopPropagation();setLang(state.lang==='ru'?'en':'ru');state.bTxt=null;render();return;}
@@ -873,7 +616,7 @@ document.addEventListener('click',function(e){
   var mf=e.target.closest('[data-mf]');if(mf){e.preventDefault();e.stopPropagation();state.fMap=mf.getAttribute('data-mf');render();return;}
   var sm=e.target.closest('[data-saint-map]');if(sm){e.preventDefault();e.stopPropagation();var p=sm.getAttribute('data-saint-map').split(',');state.fly={lat:parseFloat(p[0]),lng:parseFloat(p[1]),name:sm.getAttribute('data-saint-name')||''};go('map');return;}
   var mb=e.target.closest('[data-maps-lat]');
-  if(mb){e.preventDefault();e.stopPropagation();var lat=parseFloat(mb.getAttribute('data-maps-lat')),lng=parseFloat(mb.getAttribute('data-maps-lng'));var M=T().map;var html='<div style="font-family:Inter,sans-serif;min-width:160px"><button type="button" data-maps-lat="'+lat+'" data-maps-lng="'+lng+'" style="padding:5px 10px;border-radius:6px;background:#2f4a6b;color:#fff;border:none;cursor:pointer;font:inherit;font-size:.8rem">'+E(M.route)+'</button></div>';flyTo(lat,lng,html);setTimeout(function(){window.scrollTo({top:0,behavior:'smooth'});},1200);return;}
+  if(mb){e.preventDefault();e.stopPropagation();var lat=parseFloat(mb.getAttribute('data-maps-lat')),lng=parseFloat(mb.getAttribute('data-maps-lng'));var M=T().map;var html='<div style="font-family:Inter,sans-serif;min-width:170px;font-size:14px"><button type="button" data-maps-lat="'+lat+'" data-maps-lng="'+lng+'" style="padding:6px 12px;border-radius:6px;background:#2f4a6b;color:#fff;border:none;cursor:pointer;font:inherit;font-size:.9rem">'+E(M.route)+'</button></div>';flyTo(lat,lng,html);setTimeout(function(){window.scrollTo({top:0,behavior:'smooth'});},1200);return;}
   var bnav=e.target.closest('[data-bnav]');if(bnav){e.preventDefault();e.stopPropagation();navChapter(bnav.getAttribute('data-bnav'));return;}
   var ch=e.target.closest('[data-choice]');
   if(ch){e.preventDefault();e.stopPropagation();var i=parseInt(ch.getAttribute('data-choice'),10);var sc=STORY[state.lang].scenes[state.story.i];var c=sc.c[i];state.story.score+=c.s;state.story.outcome=c.o;render();return;}
@@ -891,23 +634,13 @@ document.addEventListener('click',function(e){
   }
   if(e.target.id==='bLoad'){e.preventDefault();loadChapter(state.bBook,state.bCh);return;}
 });
-
 document.addEventListener('change',function(e){
   if(e.target.id==='bBook'){state.bBook=e.target.value;state.bCh=1;state.bTxt=null;loadChapter(state.bBook,1);return;}
   if(e.target.id==='bCh'){state.bCh=parseInt(e.target.value,10);loadChapter(state.bBook,state.bCh);return;}
   var cb=e.target.closest('[data-deed]');
   if(cb){var id=cb.getAttribute('data-deed');if(cb.checked)state.deeds[id]=true;else delete state.deeds[id];try{localStorage.setItem('put_deeds_'+state.week,JSON.stringify(state.deeds));}catch(err){}render();}
 });
-
-window.addEventListener('hashchange',function(){
-  var tab=location.hash.replace('#','');
-  if(TABS.indexOf(tab)!==-1)state.tab=tab;
-  else if(tab==='privacy')state.tab='privacy';
-  else state.tab='404';
-  render();
-});
-
-/* ===== СТАРТ ===== */
+window.addEventListener('hashchange',function(){var tab=location.hash.replace('#','');if(TABS.indexOf(tab)!==-1)state.tab=tab;else if(tab==='privacy')state.tab='privacy';else state.tab='404';render();});
 try{
   var th='sky';try{th=localStorage.getItem(T_KEY)||'sky';}catch(e){}
   setTheme(th);
@@ -924,7 +657,6 @@ try{
 }catch(err){
   document.getElementById('app').innerHTML='<div class="err"><b>Ошибка запуска:</b>\n\n'+(err&&err.stack?err.stack:err)+'</div>';
 }
-
 })();
 </script>
 </body>
