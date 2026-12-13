@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://skatdez.github.io/sitemap.xml
